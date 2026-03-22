@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="description" content="CloudPhoto 移动应用官方介绍：照片存于您自有的云存储，App 内备份与整理；暂不提供网页版个人相册。" />
+    <title>CloudPhoto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500&family=Syne:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('cloudphoto-theme');
+          var root = document.documentElement;
+          var isDark = t === 'dark';
+          root.setAttribute('data-theme', isDark ? 'dark' : 'light');
+          root.classList.toggle('dark', isDark);
+          root.style.colorScheme = isDark ? 'dark' : 'light';
+        } catch (e) {}
+      })();
+    </script>
+    <script type="module" crossorigin src="/assets/index-DqXcRCOE.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-s4MsL2hS.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
